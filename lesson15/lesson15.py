@@ -13,8 +13,7 @@ next token. To train one you need four pieces, and you write all of them:
 
 Then a generator uses the model in a loop: predict, append, repeat (5).
 
-Exercise 1 is filled in. In Exercises 2-5, replace every ____ with the right
-name or number (Cmd+F, search ____), save, then run the checker:
+Every exercise is filled in. Run the checker:
     python check15.py
 """
 import re
