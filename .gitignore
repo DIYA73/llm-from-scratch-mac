@@ -9,6 +9,10 @@ __pycache__/
 *.csv
 *.tsv
 *.json
+*.jsonl
+*.part
+*.tmp
+book-logs/
 the-verdict.txt
 fastest_device.txt
 sms_spam_collection/
