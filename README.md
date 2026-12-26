@@ -1,5 +1,7 @@
 # LLMs from scratch on a 16 GB Mac
 
+[![checks](https://github.com/DIYA73/llm-from-scratch-mac/actions/workflows/checks.yml/badge.svg)](https://github.com/DIYA73/llm-from-scratch-mac/actions/workflows/checks.yml)
+
 Eighteen hands-on lessons in which I build GPT-2 and Qwen3 in PyTorch, fine-tune, align and speed them up, then teach Qwen3 to reason. Everything ran on a MacBook Pro with an Apple M5 (10-core GPU) and 16 GB of unified memory, on PyTorch's MPS backend.
 
 Lessons 15–22 follow Sebastian Raschka's [Build a Large Language Model (From Scratch)](https://github.com/rasbt/LLMs-from-scratch): chapters 2–7 and appendices D and E. Lessons 23–26 use the same repository's bonus material: KV caches, Qwen3 from scratch, and DPO. Lessons 27–32 follow his [Build a Reasoning Model (From Scratch)](https://github.com/rasbt/reasoning-from-scratch), chapters 3–8: grading answers, inference-time scaling, reinforcement learning with GRPO, and distillation.
@@ -65,6 +67,8 @@ cd lesson26
 python check26.py
 python demo26.py
 ```
+
+`python run_checks.py`, from the repository's main folder, runs every lesson's checker. GitHub Actions runs it on every pull request and on `main`.
 
 Keep the lesson folders side by side: later lessons import earlier ones. Run the demos in order the first time, because some need an earlier demo's output: lesson 21 compares with lesson 19's classifier, lesson 26 starts from lesson 20's model, and lessons 28–32 put their scores next to the earlier lessons' logs. On the first run the demos download what they need: GPT-2 and Qwen3 weights from Hugging Face, and the books' datasets. The long runs (lessons 30–32) save as they go: after a crash or Ctrl+C, the same command carries on from the last save.
 
